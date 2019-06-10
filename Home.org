@@ -1,3 +1,7 @@
+#+BEGIN_QUOTE
+My study project
+#+END_QUOTE
+
 * Welcome to the Pis_Big_Project wiki! There is project made by Parovinchak Pasha for Roshen-Lviv company.
 
 *** Tools:
